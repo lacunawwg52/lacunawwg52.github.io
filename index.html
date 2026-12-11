@@ -53,9 +53,9 @@ nav a:hover{color:var(--ice)}
     <div class="lead">
       <div>
         <h1>Єгор Поляков</h1>
-        <p>Студент спеціальності «Кібербезпека та захист інформації», група КБ 25-1. Створюю відеоконтент для YouTube і пишу код на C++.</p>
+        <p>Студент спеціальності «Кібербезпека та захист інформації», група КБ 25-1. Створюю відеоконтент для YouTube, роблю сайти та програми для автоматизації роботи.</p>
       </div>
-      <div class="tags"><span>Кібербезпека</span><span>YouTube</span><span>Монтаж і анімація</span><span>C++</span></div>
+      <div class="tags"><span>Кібербезпека</span><span>YouTube</span><span>Монтаж і анімація</span><span>Веб-розробка</span><span>Автоматизація</span></div>
     </div>
     <svg class="scene" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-label="Ілюстрація: монітор відеоредактора з кадром анімації та монтажною стрічкою">
       <defs>
@@ -102,11 +102,12 @@ nav a:hover{color:var(--ice)}
 .facts div:last-child{border:0}
 .facts span{color:var(--soft)}
 .facts b{text-align:right}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:28px}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
 .skills div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
 .skills h3{font-size:16px;margin-bottom:6px}
 .skills p{margin:0;color:var(--soft);font-size:15px}
-@media(max-width:760px){.about{grid-template-columns:1fr}}
+@media(max-width:760px){.about{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.skills{grid-template-columns:1fr}}
 </style>
 <section class="band" id="about"><div class="wrap">
   <h2>Про себе</h2>
@@ -127,6 +128,8 @@ nav a:hover{color:var(--ice)}
     <div><h3>Програмування</h3><p>C++: практичні роботи курсу, звіти до них у Word.</p></div>
     <div><h3>Відеомонтаж</h3><p>CapCut: вертикальні та горизонтальні відео, ритм, субтитри, ефекти, обкладинки.</p></div>
     <div><h3>Анімація</h3><p>Стікмен-історії у GrowKaz Stickman Studio, єдиний візуальний стиль каналу.</p></div>
+    <div><h3>Веб-розробка</h3><p>HTML і CSS: верстка сайтів з адаптивним дизайном, розміщення на GitHub Pages. Цей сайт — мій.</p></div>
+    <div><h3>Автоматизація</h3><p>Програма для автоматичного монтажу відео з озвучки та зображень, яку ми створили з другом.</p></div>
     <div><h3>Інструменти ШІ</h3><p>Озвучка (ElevenLabs, Lumean), генерація зображень, Claude для сценаріїв.</p></div>
   </div>
 </div></section>
@@ -181,7 +184,8 @@ nav a:hover{color:var(--ice)}
 </div></section>
 
 <style>
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cards article:last-child:nth-child(odd){grid-column:1/-1}
 .cards article{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--bg)}
 .cards h3{font-size:18px;margin-bottom:8px}
 .cards p{margin:0;color:var(--soft);font-size:15px}
@@ -193,6 +197,8 @@ nav a:hover{color:var(--ice)}
   <div class="cards">
     <article><h3>FINURIK</h3><p>Англомовний канал анімованих історій «What If» зі стікменами: сценарій, озвучка, анімація та обкладинки в одному стилі.</p><small>Довгі відео · у процесі</small></article>
     <article><h3>Gründerstunde</h3><p>Німецькомовний канал про історії брендів: Adidas і Puma, Porsche і VW та інші. Процес майже повністю автоматизований.</p><small>Документальні відео · у процесі</small></article>
+    <article><h3>Програма автомонтажу</h3><p>Разом із другом створили інструмент, який підбирає згенеровані зображення до кожного рядка озвучки та автоматично збирає відео. Завдяки йому випуск роликів став майже автоматичним.</p><small>Автоматизація · працює</small></article>
+    <article><h3>Сайт-портфоліо</h3><p>Цей сайт: верстка на HTML і CSS, адаптивний дизайн для комп’ютера й телефона, розміщення на GitHub Pages.</p><small>Веб-розробка · завершено</small></article>
     <article><h3>Практичні з C++</h3><p>Навчальні програми з курсу програмування та оформлені звіти до кожної практичної роботи.</p><small>Навчання · постійно</small></article>
   </div>
 </div></section>
