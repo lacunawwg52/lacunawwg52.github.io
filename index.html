@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портфоліо Єгора Полякова</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday personal page of a student and video creator, confident but tidy
+   IDEA a video editor's workspace: monitor with a stickman frame above a timeline of tracks
+   PICTURE the editor scene, wide under the name; project figures as big counters
+   COLOUR his channel's ARCTIC palette: deep navy ground, ice blue, white, one coral accent
+   TYPE Unbounded for headings + Manrope for text
+   LAYOUT nav, name across the top, picture full width beneath; then bands stacked; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#f3f8fd,#081426);--ink:light-dark(#0b1b33,#eaf4ff);--soft:light-dark(#4a5d78,#a9bdd6);--ice:light-dark(#1f7fd1,#8fd3ff);--panel:light-dark(#ffffff,#0f2240);--line:light-dark(#cfe0f1,#1d3558);--hot:#ff5a4e;--navy:#0b1b33}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:18px}
+.band{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:var(--ice)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-family:Unbounded,sans-serif;font-size:15px;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:8px 0}
+nav a:hover{color:var(--ice)}
+</style>
+<nav><div class="wrap"><b>Єгор Поляков</b><a href="#about">Про себе</a><a href="#project">Проєкт</a><a href="#more">Інші роботи</a><a href="#contact">Контакти</a></div></nav>
+
+<style>
+.hero{background:var(--navy);color:#eaf4ff;padding-bottom:0}
+.hero h1{font-size:clamp(38px,6vw,72px);font-weight:800}
+.hero .lead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 40px;margin-bottom:clamp(22px,3vw,40px)}
+.hero p{margin:12px 0 0;font-size:18px;color:#a9bdd6;max-width:34em}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1px solid #2b4a75;border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600;color:#cfe6ff;white-space:nowrap}
+.scene{display:block;width:100%;height:clamp(230px,34vw,420px)}
+.blink{animation:bl 1.2s steps(2) infinite}
+@keyframes bl{50%{opacity:.2}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div class="lead">
+      <div>
+        <h1>Єгор Поляков</h1>
+        <p>Студент спеціальності «Кібербезпека та захист інформації», група КБ 25-1. Створюю відеоконтент для YouTube і пишу код на C++.</p>
+      </div>
+      <div class="tags"><span>Кібербезпека</span><span>YouTube</span><span>Монтаж і анімація</span><span>C++</span></div>
+    </div>
+    <svg class="scene" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-label="Ілюстрація: монітор відеоредактора з кадром анімації та монтажною стрічкою">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb4f0"/><stop offset="1" stop-color="#cfeaff"/></linearGradient>
+        <clipPath id="pv"><rect x="196" y="56" width="520" height="230" rx="6"/></clipPath><linearGradient id="scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16304f"/><stop offset="1" stop-color="#0d213b"/></linearGradient>
+      </defs>
+      <rect x="150" y="10" width="900" height="400" rx="22" fill="#1a3558"/>
+      <rect x="150" y="10" width="900" height="6" rx="3" fill="#3d6596"/>
+      <rect x="172" y="34" width="856" height="376" fill="url(#scr)"/>
+      <rect x="196" y="56" width="520" height="230" rx="6" fill="url(#sky)"/>
+      <g clip-path="url(#pv)"><ellipse cx="456" cy="262" rx="320" ry="30" fill="#e9f5ff"/><rect x="196" y="262" width="520" height="30" fill="#e9f5ff"/></g>
+      <g fill="#ffffff" opacity=".9"><ellipse cx="300" cy="110" rx="46" ry="16"/><ellipse cx="330" cy="100" rx="30" ry="18"/><ellipse cx="600" cy="90" rx="38" ry="13"/></g>
+      <g stroke="#0b1b33" stroke-width="7" stroke-linecap="round" fill="none">
+        <line x1="400" y1="196" x2="400" y2="240"/><line x1="400" y1="240" x2="384" y2="276"/><line x1="400" y1="240" x2="418" y2="276"/><line x1="400" y1="208" x2="378" y2="228"/><line x1="400" y1="208" x2="428" y2="186"/>
+        <line x1="520" y1="196" x2="520" y2="240"/><line x1="520" y1="240" x2="506" y2="276"/><line x1="520" y1="240" x2="536" y2="276"/><line x1="520" y1="208" x2="494" y2="190"/><line x1="520" y1="208" x2="540" y2="230"/>
+      </g>
+      <circle cx="400" cy="178" r="20" fill="#0b1b33"/><circle cx="520" cy="178" r="20" fill="#0b1b33"/>
+      <g fill="#fff"><circle cx="407" cy="175" r="5"/><circle cx="513" cy="175" r="5"/></g>
+      <g fill="#0b1b33"><circle cx="409" cy="175" r="2.2"/><circle cx="511" cy="175" r="2.2"/></g>
+      <path d="M452 150c-6-10 8-16 10-6c2-10 16-4 10 6l-10 10z" fill="#ff5a4e"/>
+      <rect x="204" y="64" width="62" height="22" rx="4" fill="#0b1b33" opacity=".75"/><circle cx="216" cy="75" r="5" fill="#ff5a4e" class="blink"/><text x="226" y="80" font-size="13" font-family="Manrope" font-weight="800" fill="#fff">REC</text>
+      <g font-family="Manrope" font-size="14" fill="#a9bdd6">
+        <rect x="740" y="56" width="264" height="230" rx="6" fill="#0a1a30"/>
+        <text x="760" y="86" fill="#eaf4ff" font-weight="800">Проєкт</text>
+        <text x="760" y="114">Формат: 9:16, Shorts</text>
+        <text x="760" y="140">Платформа: YouTube</text>
+        <text x="760" y="166">Темп: 1–2 відео/день</text>
+        <rect x="760" y="190" width="224" height="8" rx="4" fill="#1d3558"/><rect x="760" y="190" width="170" height="8" rx="4" fill="#8fd3ff"/>
+        <text x="760" y="226">Рендер…</text>
+        <rect x="760" y="244" width="110" height="28" rx="6" fill="#ff5a4e"/><text x="778" y="263" fill="#fff" font-weight="800">Експорт</text>
+      </g>
+      <rect x="196" y="304" width="808" height="94" rx="6" fill="#0a1a30"/>
+      <g id="tracks"></g>
+      <line x1="470" y1="300" x2="470" y2="402" stroke="#ff5a4e" stroke-width="3"/><path d="M462 298h16l-8 10z" fill="#ff5a4e"/>
+    </svg>
+  </div>
+</header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.about p{margin:0 0 14px;max-width:38em}
+.facts{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px 20px}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border:0}
+.facts span{color:var(--soft)}
+.facts b{text-align:right}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px;margin-top:28px}
+.skills div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.skills h3{font-size:16px;margin-bottom:6px}
+.skills p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap">
+  <h2>Про себе</h2>
+  <div class="about">
+    <div>
+      <p>Мене звати Єгор, я з України. Навчаюся за спеціальністю «Кібербезпека та захист інформації» і паралельно розвиваю власні YouTube-канали: від коротких відео до довгих анімованих історій.</p>
+      <p>Мені подобається доводити роботу до результату, який можна виміряти: переглядами, утриманням глядача, робочим кодом. Відео вчать мене планувати, працювати за дедлайнами та автоматизувати рутину, а навчання дає технічну базу для захисту інформації.</p>
+      <p>Мета на найближчі роки: поєднати технічну освіту з контентом і зробити YouTube стабільним джерелом доходу.</p>
+    </div>
+    <div class="facts">
+      <div><span>Спеціальність</span><b>Кібербезпека та захист інформації</b></div>
+      <div><span>Група</span><b>КБ 25-1</b></div>
+      <div><span>Країна</span><b>Україна</b></div>
+      <div><span>Мови</span><b>українська, російська, англійська</b></div>
+    </div>
+  </div>
+  <div class="skills">
+    <div><h3>Програмування</h3><p>C++: практичні роботи курсу, звіти до них у Word.</p></div>
+    <div><h3>Відеомонтаж</h3><p>CapCut: вертикальні та горизонтальні відео, ритм, субтитри, ефекти, обкладинки.</p></div>
+    <div><h3>Анімація</h3><p>Стікмен-історії у GrowKaz Stickman Studio, єдиний візуальний стиль каналу.</p></div>
+    <div><h3>Інструменти ШІ</h3><p>Озвучка (ElevenLabs, Lumean), генерація зображень, Claude для сценаріїв.</p></div>
+  </div>
+</div></section>
+
+<style>
+.proj{background:var(--panel);border-block:1px solid var(--line)}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 30px;margin-bottom:26px}
+.ph p{margin:0;color:var(--soft)}
+.badge{background:var(--hot);color:#fff;font-weight:800;font-size:14px;border-radius:99px;padding:6px 14px;white-space:nowrap}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:14px;margin-bottom:34px}
+.nums div{background:var(--navy);color:#eaf4ff;border-radius:14px;padding:18px 20px}
+.nums b{display:block;font-family:Unbounded,sans-serif;font-size:clamp(30px,4vw,46px);line-height:1.05;color:#8fd3ff;white-space:nowrap}
+.nums span{font-size:15px;color:#a9bdd6}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px}
+.steps h3{font-size:18px;margin-bottom:6px}
+.steps p{margin:0;color:var(--soft)}
+@media(max-width:700px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band proj" id="project"><div class="wrap">
+  <div class="ph">
+    <div><h2 style="margin-bottom:8px">Завершений проєкт: канал Roblox Shorts</h2><p>Короткі вертикальні відео з геймплеєм Roblox для дитячої аудиторії YouTube.</p></div>
+    <span class="badge">Завершено</span>
+  </div>
+  <div class="nums">
+    <div><b>2,1 млн</b><span>переглядів (2 093 066)</span></div>
+    <div><b>+6,1 тис.</b><span>нових підписників</span></div>
+    <div><b>8,3 тис.</b><span>годин перегляду</span></div>
+    <div><b>285 тис.</b><span>переглядів у найкращого відео</span></div>
+  </div>
+  <div class="steps">
+    <div><h3>Задача</h3><p>З нуля набрати аудиторію на YouTube за допомогою коротких відео, записаних самостійно, без команди й акторів.</p></div>
+    <div><h3>Що я зробив</h3><p>Підібрав формат і нішу, сам записував геймплей, монтував у CapCut, писав назви та випускав по одному-два відео щодня, стежачи за статистикою.</p></div>
+    <div><h3>Результат</h3><p>2 093 066 переглядів, 8,3 тис. годин перегляду і +6,1 тис. підписників приблизно за півтора місяця. Найкраще відео набрало 285 тис. переглядів, друге — 161 тис.</p></div>
+    <div><h3>Висновок</h3><p>Однотипний ручний монтаж щодня швидко виснажує. Тому в наступних проєктах я автоматизую рутину і більше часу віддаю ідеям.</p></div>
+  </div>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+.gal figure{margin:0;background:#0d0d0d;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gal img{display:block;width:100%;height:auto}
+.gal figcaption{padding:10px 14px;font-size:14px;color:#c9d6e6;background:#111}
+.gal .wide{grid-column:1/-1}
+@media(max-width:700px){.gal{grid-template-columns:1fr}}
+</style>
+  <h3 style="margin-top:40px;font-size:22px">Скріншоти</h3>
+  <div class="gal">
+    <figure class="wide"><img src="channel.jpg" alt="Аналітика каналу: 2,1 млн переглядів, 8,3 тис. годин, +6,1 тис. підписників" loading="lazy"><figcaption>Аналітика каналу за період проєкту: 2 093 066 переглядів</figcaption></figure>
+    <figure><img src="video1.jpg" alt="Аналітика відео: 285,3 тис. переглядів" loading="lazy"><figcaption>Найкраще відео: 285,3 тис. переглядів, +776 підписників</figcaption></figure>
+    <figure><img src="video2.jpg" alt="Аналітика відео: 161,7 тис. переглядів" loading="lazy"><figcaption>Друге відео: 161,7 тис. переглядів, +156 підписників</figcaption></figure>
+    <figure class="wide"><img src="capcut.jpg" alt="Монтаж відео в CapCut" loading="lazy"><figcaption>Монтаж у CapCut: відеодоріжки, субтитри, ефекти та звук на таймлайні</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cards article{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--bg)}
+.cards h3{font-size:18px;margin-bottom:8px}
+.cards p{margin:0;color:var(--soft);font-size:15px}
+.cards small{display:block;margin-top:12px;font-weight:700;color:var(--ice);font-size:14px}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+</style>
+<section class="band" id="more"><div class="wrap">
+  <h2>Інші напрями роботи</h2>
+  <div class="cards">
+    <article><h3>FINURIK</h3><p>Англомовний канал анімованих історій «What If» зі стікменами: сценарій, озвучка, анімація та обкладинки в одному стилі.</p><small>Довгі відео · у процесі</small></article>
+    <article><h3>Gründerstunde</h3><p>Німецькомовний канал про історії брендів: Adidas і Puma, Porsche і VW та інші. Процес майже повністю автоматизований.</p><small>Документальні відео · у процесі</small></article>
+    <article><h3>Практичні з C++</h3><p>Навчальні програми з курсу програмування та оформлені звіти до кожної практичної роботи.</p><small>Навчання · постійно</small></article>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--navy);color:#a9bdd6}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;align-items:end}
+footer h2{color:#eaf4ff;margin-bottom:8px}
+footer p{margin:0}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+  <div><h2>Контакти</h2><p>Єгор Поляков, група КБ 25-1. Відкритий до спільних відеопроєктів і навчальних командних робіт.</p></div>
+  <p>Україна · 2026</p>
+</div></footer>
+
+<script>
+{
+  const g=document.getElementById('tracks');
+  const rows=[
+    {y:314,c:'#8fd3ff',n:'Відео',cl:[[206,120],[330,90],[424,150],[578,70],[652,180],[836,160]]},
+    {y:344,c:'#ff5a4e',n:'Голос',cl:[[206,250],[462,300],[768,226]]},
+    {y:374,c:'#5d7fa8',n:'Музика',cl:[[206,790]]}
+  ];
+  g.innerHTML=rows.map(r=>r.cl.map(([x,w])=>`<rect x="${x}" y="${r.y}" width="${w-6}" height="22" rx="4" fill="${r.c}" opacity=".9"/>`).join('')).join('');
+}
+</script>
+</body>
+</html>
